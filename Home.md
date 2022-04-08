@@ -4,6 +4,7 @@
 
 ### Milestones
 - 매 주마다의 목표를 간략하게 적음
+- 진행 상황에 모든 Issues ∙ PR을 남겨 놓음
 
 ### Pull Request
 - 기능 별로 완료된 작업 시: feature => develop
@@ -11,3 +12,4 @@
 
 ### Project
 - 프로젝트 하나로만 진행함
+- 진행 상황에 모든 Issues만 남겨 놓음
